@@ -48,7 +48,7 @@ const osintToolsData: OsintTool[] = [
   // KULLANICI ADI
   { name: "Sherlock", icon: UserCircle, description: "Çok sayıda sosyal medya platformunda ve web sitesinde belirli bir kullanıcı adını arar.", url: "https://github.com/sherlock-project/sherlock", categories: ["Kullanıcı Adı", "Sosyal Medya Profili"]},
   { name: "WhatsMyName.app", icon: UserCircle, description: "Farklı kategorilerdeki yüzlerce web sitesinde bir kullanıcı adının varlığını kontrol eder.", url: "https://whatsmyname.app/", categories: ["Kullanıcı Adı"]},
-  { name: "UserSearch.org", icon: UserCircle, description: "Sosyal ağlarda, forumlarda ve diğer platformlarda kullanıcı adı ve e-posta ile arama yapar.", url: "https://www.usersearch.org/", categories: ["Kullanıcı Adı", "E-posta Adresi", "Sosyal Medya Profili"]},
+  { name: "UserSearch", icon: UserCircle, description: "Kullanıcı adı, e-posta ve telefon araştırmaları için açık kaynak ve premium verileri tek platformda birleştirir. Bazı kullanıcı adı aramaları hesap gerektirmez; tam erişim için hesap gerekir, premium veriler ücretlidir.", url: "https://usersearch.com/", categories: ["Kullanıcı Adı", "E-posta Adresi", "Telefon Numarası", "Sosyal Medya Profili"]},
   { name: "KnowEm", icon: UserCircle, description: "Markanız veya kullanıcı adınız için 500'den fazla popüler sosyal medya sitesinde uygunluğu kontrol eder.", url: "https://knowem.com/", categories: ["Kullanıcı Adı", "Sosyal Medya Profili"]},
 
   // IP ADRESİ
